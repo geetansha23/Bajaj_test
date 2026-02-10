@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BFHL API Tester</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🚀 BFHL API Tester</h1>
+    <p class="subtitle">Test Fibonacci, Prime, LCM, HCF & AI APIs</p>
+
+    <select id="type">
+      <option value="fibonacci">Fibonacci</option>
+      <option value="prime">Prime</option>
+      <option value="lcm">LCM</option>
+      <option value="hcf">HCF</option>
+      <option value="AI">AI Question</option>
+    </select>
+
+    <textarea
+      id="input"
+      placeholder="Enter input (number / array / question)"
+    ></textarea>
+
+    <button onclick="sendRequest()">Send Request</button>
+
+    <div class="result">
+      <h3>Response</h3>
+      <pre id="output">{}</pre>
+    </div>
+
+    <button class="health" onclick="checkHealth()">Check Health</button>
+  </div>
+</body>
+<script src="script.js"></script>
+</html>
